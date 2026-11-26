@@ -852,6 +852,12 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 .vframe.missing .playbtn{display:none}
 
 </style>
+<style>
+/* ===== Hero · drone video background ===== */
+#hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+#hero .hero-shade{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(270deg,rgba(11,22,34,.88) 0%,rgba(11,22,34,.62) 45%,rgba(11,22,34,.35) 100%),linear-gradient(0deg,rgba(11,22,34,.55),transparent 40%)}
+@media(max-width:768px){#hero .hero-shade{background:rgba(11,22,34,.7)}}
+</style>
 </head>
 <body>
 <div id="bar"></div>
@@ -860,7 +866,7 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <!-- ===== COVER ===== -->
   <section class="slide dark co-brand-slide" id="partnership-open" data-dot="אסטרל וארבעים ושתיים"><div class="co-brand-inner"><div class="co-brand-row reveal d1"><div class="co-logo"><img class="co-astral" src="media/aef607b7d4.png" alt="Astral Hotels"></div><svg class="co-star" viewBox="0 0 256 236" aria-hidden="true"><path fill="currentColor" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0Z"/></svg><div class="co-logo"><img class="co-agency" src="media/e6960922f8.svg" alt="ארבעים ושתיים — סושיאל, דיגיטל, קריאייטיב"></div></div></div><span class="slide-page-number" aria-label="שקף 1 מתוך 26">1 / 26</span></section>
 
-<section class="slide dark" id="hero" data-dot="שער"><div class="astral-star-trace" aria-hidden="true"><div class="star-position"><div class="star-rotor"><svg class="star-face star-outline" viewBox="-12 -12 280 260"><path pathLength="1000" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0 Z"/></svg><svg class="star-face star-white" viewBox="-12 -12 280 260"><path d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0 Z"/></svg></div></div></div>
+<section class="slide dark" id="hero" data-dot="שער"><video class="hero-bg" src="media/hero-pool.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><div class="hero-shade" aria-hidden="true"></div><div class="astral-star-trace" aria-hidden="true"><div class="star-position"><div class="star-rotor"><svg class="star-face star-outline" viewBox="-12 -12 280 260"><path pathLength="1000" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0 Z"/></svg><svg class="star-face star-white" viewBox="-12 -12 280 260"><path d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0 Z"/></svg></div></div></div>
     <div class="glowline"></div>
     <img class="brand" src="media/aef607b7d4.png" alt="Astral Hotels">
     <div class="hero-inner wrap hero-refined"><div class="hero-period">ינואר–אוקטובר</div><h1><span class="hero-title-line">סיכום 2026</span><span class="hero-subtitle-line">עולים דרגה בפעילות הסושיאל</span></h1></div>
