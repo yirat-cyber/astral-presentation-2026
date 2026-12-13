@@ -968,7 +968,25 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 @keyframes drCloud{from{transform:translateX(-40px)}to{transform:translateX(60px)}}
 .dr-wave{animation:drWave 3s linear infinite}@keyframes drWave{to{transform:translateX(-40px)}}
 @media (prefers-reduced-motion:reduce){.dr-fly{animation:none;transform:translate(330px,60px)}.dr-fly *,.fest *,.ph-screen *{animation:none!important}}
-#hr-stars .star-post{display:block}#hr-stars .star-post img{width:100%;flex:none}#hr-stars .star-grid{max-width:min(1000px,calc((100vh - 400px) * 2.45));margin-inline:0}#hr-feed-intro .fest-title{font-size:clamp(64px,7.6vw,124px);line-height:1.05;font-weight:900}.ph-screen{direction:rtl}</style>
+#hr-stars .star-post{display:block}#hr-stars .star-post img{width:100%;flex:none}#hr-stars .star-grid{max-width:min(1000px,calc((100vh - 400px) * 2.45));margin-inline:0}#hr-feed-intro .fest-title{font-size:clamp(64px,7.6vw,124px);line-height:1.05;font-weight:900}.ph-screen{direction:rtl}
+#hr-ideas .id-title{position:relative;display:inline-block;font-size:clamp(48px,5.4vw,84px);font-weight:900;line-height:1.1;color:#0b1622;padding:0 6px}
+#hr-ideas .id-title em{font-style:normal;background:linear-gradient(100deg,#a8823f 0%,#e9cf8f 35%,#b8913f 55%,#f3dfa6 75%,#a8823f 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:festShine 5s linear infinite}
+.id-bulb{display:inline-block;font-size:.62em;vertical-align:.25em;animation:idBulb 2.6s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes idBulb{0%,100%{transform:rotate(-8deg) scale(1);filter:drop-shadow(0 0 0 rgba(255,210,90,0))}50%{transform:rotate(8deg) scale(1.08);filter:drop-shadow(0 0 14px rgba(255,210,90,.9))}}
+.id-sp{position:absolute;color:#C9A86A;animation:festTw 2.4s ease-in-out infinite;pointer-events:none}
+.id-sp.sp1{top:-14px;right:-26px;font-size:26px}.id-sp.sp2{bottom:-6px;right:42%;font-size:18px;animation-delay:.8s}.id-sp.sp3{top:4px;left:-30px;font-size:22px;animation-delay:1.5s}
+#hr-ideas .id-card{position:relative;border:none;border-radius:22px;padding:26px 26px 22px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#C9A86A,#f3dfa6 40%,#3aa6c9 100%) border-box;border:3px solid transparent;box-shadow:0 18px 40px rgba(11,22,34,.14);transform:rotate(-1.2deg);transition:transform .35s}
+#hr-ideas .id-card:hover{transform:rotate(0) scale(1.02)}
+.id-badge{position:absolute;top:-16px;right:22px;background:#0b1622;color:#f3dfa6;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px;box-shadow:0 6px 14px rgba(11,22,34,.25)}
+#hr-ideas .id-card h3{font-size:clamp(24px,2.2vw,32px);font-weight:900;line-height:1.15;margin:8px 0 10px;color:#0b1622}
+#hr-ideas .id-card h3 em{font-style:normal;color:#1d6f93}
+#hr-ideas .id-card p{font-size:16px;line-height:1.65;color:#3a4854}
+#hr-ideas .id-card p b{color:#0b1622;background:linear-gradient(transparent 60%,rgba(243,223,166,.8) 60%)}
+.id-chips{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.id-chips li{display:flex;align-items:center;gap:10px;background:#f8f3e8;border-radius:12px;padding:8px 12px;font-size:15px;font-weight:700;color:#0b1622;transition:transform .2s,background .2s}
+.id-chips li:hover{transform:translateX(-4px);background:#f3e6c8}
+.id-chips i{font-style:normal;font-size:20px;line-height:1}
+</style>
 </head>
 <body><video class="deck-bg" src="media/hero-pool.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div id="bar"></div>
@@ -1256,8 +1274,8 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 </div><span class="slide-page-number" aria-label="שקף 29 מתוך 31">29 / 31</span></section>
 <section class="slide sand hrx" id="hr-ideas" data-dot="רעיונות ל־2027"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">2027 · רעיונות</div>
-<h2 class="reveal d1">רעיונות ל־2027</h2>
-<div class="id-grid"><div class="id-card reveal d2"><span class="n">01</span><h3>רחפן גיוס מעל הטיילת</h3><p>רחפן עם שלט ״אסטרל מגייסים עובדים!״ שטס בין המלונות באילת. אורחים ועוברים ושבים מצלמים אותו בעצמם, והתוכן מגיע לסושיאל ואולי גם לחדשות.</p><ul><li>מצטלם לבד, ומייצר תוכן אורגני</li><li>מראה את כל מלונות הרשת בטיסה אחת</li><li>קורץ, מצחיק וזכיר</li></ul></div><div class="id-art reveal d3"><svg class="dr-svg" viewBox="0 0 820 430" role="img" aria-label="המחשה: רחפן עם שלט אסטרל מגייסים עובדים טס מעל המלונות באילת">
+<h2 class="id-title reveal d1"><span class="id-sp sp1">✦</span><span class="id-sp sp2">✧</span><span class="id-sp sp3">✦</span>רעיונות <em>ל־2027</em> <span class="id-bulb" aria-hidden="true">💡</span></h2>
+<div class="id-grid"><div class="id-card reveal d2"><span class="id-badge">רעיון 01 <span aria-hidden="true">🚁</span></span><h3>רחפן גיוס <em>מעל הטיילת</em></h3><p>רחפן עם שלט <b>״אסטרל מגייסים עובדים!״</b> שטס בין המלונות באילת. אורחים ועוברים ושבים מצלמים אותו בעצמם, והתוכן מגיע לסושיאל, ואולי גם לחדשות.</p><ul class="id-chips"><li><i aria-hidden="true">📸</i>מצטלם לבד, ומייצר תוכן אורגני</li><li><i aria-hidden="true">🏨</i>כל מלונות הרשת בטיסה אחת</li><li><i aria-hidden="true">😄</i>קורץ, מצחיק וזכיר</li></ul></div><div class="id-art reveal d3"><svg class="dr-svg" viewBox="0 0 820 430" role="img" aria-label="המחשה: רחפן עם שלט אסטרל מגייסים עובדים טס מעל המלונות באילת">
 <defs><linearGradient id="drSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd3ec"/><stop offset=".75" stop-color="#f6e7c8"/></linearGradient>
 <linearGradient id="drSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6c9"/><stop offset="1" stop-color="#1d6f93"/></linearGradient>
 <clipPath id="drClip"><rect width="820" height="430" rx="22"/></clipPath></defs>
