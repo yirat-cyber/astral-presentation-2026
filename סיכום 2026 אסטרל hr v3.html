@@ -895,26 +895,99 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 .hrx .tl-chg{font-size:14px;font-weight:700;color:#95743b;background:rgba(201,168,106,.15);border:1px solid rgba(201,168,106,.45);border-radius:100px;padding:4px 12px}
 .hrx .tl-lbl2{font-size:14px;color:#4a5965;line-height:1.45}
 @media(max-width:900px){.hrx .tl-grid{grid-template-columns:1fr}.hrx .tl-t tbody th small{display:none}}
-.vframe.iglink{display:block;cursor:pointer}.vframe.iglink img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.vframe.iglink:hover img{transform:scale(1.03)}.hrx .vs-row .vcard.pcard{width:min(calc((100vh - 400px) * 4 / 5),300px)!important}.vs-row .vframe.iglink.post{aspect-ratio:4/5!important;max-height:none!important;height:auto!important}.ig-note{font-size:12px;color:#6b7680;margin-top:14px;text-align:center}.exec{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 10px;padding:0;list-style:none}.exec li{background:#fff;border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.45;color:#3a4854;box-shadow:0 6px 18px rgba(11,22,34,.08);border-top:3px solid #C9A86A}.exec li b{display:block;font-size:15px;color:#0b1622;margin-bottom:3px}.cc-unit{font-size:.55em;font-weight:700}</style>
+.vframe.iglink{display:block;cursor:pointer}.vframe.iglink img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.vframe.iglink:hover img{transform:scale(1.03)}.hrx .vs-row .vcard.pcard{width:min(calc((100vh - 400px) * 4 / 5),300px)!important}.vs-row .vframe.iglink.post{aspect-ratio:4/5!important;max-height:none!important;height:auto!important}.ig-note{font-size:12px;color:#6b7680;margin-top:14px;text-align:center}.exec{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 10px;padding:0;list-style:none}.exec li{background:#fff;border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.45;color:#3a4854;box-shadow:0 6px 18px rgba(11,22,34,.08);border-top:3px solid #C9A86A}.exec li b{display:block;font-size:15px;color:#0b1622;margin-bottom:3px}.cc-unit{font-size:.55em;font-weight:700}
+.fest .wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.fest .kick{justify-content:center}
+.fest-stage{position:relative;padding:30px 70px;margin-top:10px}
+.fest-title{font-size:clamp(52px,6.4vw,104px);line-height:1.08;font-weight:900;color:#0b1622;letter-spacing:-.5px}
+.fest-title em{font-style:normal;display:inline-block;background:linear-gradient(100deg,#a8823f 0%,#e9cf8f 35%,#b8913f 55%,#f3dfa6 75%,#a8823f 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:festShine 5s linear infinite}
+@keyframes festShine{to{background-position:-220% 0}}
+.fs{position:absolute;color:#C9A86A;font-size:28px;animation:festTw 2.4s ease-in-out infinite;pointer-events:none}
+.fs.s1{top:0;right:6%;font-size:34px}.fs.s2{top:18%;left:0;animation-delay:.5s}.fs.s3{bottom:6%;right:0;font-size:24px;animation-delay:1s}
+.fs.s4{bottom:0;left:12%;font-size:38px;animation-delay:1.4s}.fs.s5{top:-6%;left:34%;font-size:20px;animation-delay:.8s}.fs.s6{bottom:22%;right:-2%;font-size:18px;animation-delay:1.8s}
+@keyframes festTw{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
+#hr-stars .star-grid{max-width:min(1000px,calc((100vh - 330px) * 2.1))}
+#hr-stars .star-post{background:transparent;border:none;box-shadow:0 14px 34px rgba(11,22,34,.16);transition:transform .3s}
+#hr-stars .star-post:hover{transform:translateY(-4px) scale(1.03)}
+.bud-sum{margin-top:8px;font-size:clamp(16px,1.35vw,19px);line-height:1.55;color:#33414d}
+.res-note{display:block;margin-top:10px;font-size:12.5px;color:#6b7680}
+.cm-list{display:flex;flex-direction:column;gap:6px}
+.cm-c{display:block;width:100%;height:auto;background:#fff;border:1px solid #e6dfcf;border-radius:12px;box-shadow:0 6px 16px rgba(11,22,34,.08);transition:transform .25s ease,box-shadow .25s ease;position:relative;transform-origin:center}
+.cm-c:hover{transform:scale(1.45);z-index:20;box-shadow:0 18px 40px rgba(11,22,34,.28)}
+.cm-row .cm:first-child .cm-c:hover{transform-origin:right center}.cm-row .cm:last-child .cm-c:hover{transform-origin:left center}
+.comp-t tbody tr{transition:transform .22s ease,box-shadow .22s ease;position:relative}
+.comp-t tbody tr:hover{transform:scale(1.035);z-index:3;box-shadow:0 10px 26px rgba(11,22,34,.16);background:#fff}
+.cf-phone{transition:transform .3s ease,box-shadow .3s ease;position:relative}
+.cf:hover .cf-phone{transform:scale(1.13);z-index:5;box-shadow:0 22px 46px rgba(11,22,34,.3)}
+.cf-me:hover .cf-phone{box-shadow:0 0 0 3px #f3dfa6,0 22px 50px rgba(201,168,106,.55)}
+.fx-canvas{position:fixed;inset:0;pointer-events:none;z-index:60}
+.ms-grid{display:grid;grid-template-columns:1fr auto;gap:clamp(20px,2.6vw,40px);align-items:center;margin-top:6px}
+.ms-grid .ms-cards{margin-top:16px}
+.ms-phone{position:relative;width:min(250px,calc((100vh - 330px) * .5));aspect-ratio:9/19;border-radius:36px;background:#0b1622;padding:9px;box-shadow:0 26px 50px rgba(11,22,34,.3)}
+.ph-notch{position:absolute;top:13px;left:50%;transform:translateX(-50%);width:34%;height:16px;border-radius:10px;background:#0b1622;z-index:3}
+.ph-screen{position:relative;width:100%;height:100%;border-radius:28px;overflow:hidden;background:linear-gradient(165deg,#13314a 0%,#1d6f93 55%,#C9A86A 120%);display:flex;flex-direction:column;align-items:center}
+.ph-bars{display:flex;gap:3px;width:88%;margin-top:34px}.ph-bars i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
+.ph-bars i.on{background:#fff}.ph-bars i.run::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:right;animation:phRun 5s linear infinite}
+@keyframes phRun{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.ph-user{display:flex;align-items:center;gap:6px;width:88%;margin-top:9px;color:#fff;font-size:11px}
+.ph-user img{width:22px;height:22px;border-radius:50%;background:#fff;padding:2px}.ph-user span{opacity:.7}
+.ph-glow{position:absolute;width:140%;aspect-ratio:1;top:30%;border-radius:50%;background:radial-gradient(circle,rgba(243,223,166,.35),transparent 60%)}
+.ph-sticker{position:relative;margin-top:auto;margin-bottom:auto;width:82%;background:#fff;border-radius:16px;padding:16px 14px 14px;box-shadow:0 12px 30px rgba(0,0,0,.25);text-align:center;transform:rotate(-2deg)}
+.ph-q{font-size:17px;font-weight:900;color:#0b1622;line-height:1.2}
+.ph-track{position:relative;height:9px;border-radius:6px;background:#eee;margin:22px 6px 10px}
+.ph-fill{position:absolute;inset:0 auto 0 0;width:80%;border-radius:6px;background:linear-gradient(90deg,#f3dfa6,#C9A86A,#e46b8f);transform-origin:left;animation:phFill 3.2s ease-in-out infinite alternate}
+.ph-thumb{position:absolute;top:50%;left:80%;transform:translate(-50%,-50%);font-size:28px;line-height:1;animation:phThumb 3.2s ease-in-out infinite alternate;filter:drop-shadow(0 3px 4px rgba(0,0,0,.2))}
+@keyframes phFill{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
+@keyframes phThumb{from{left:12%;font-size:20px}to{left:80%;font-size:30px}}
+.ph-res{display:flex;flex-direction:column;font-size:11px;color:#6b7680;line-height:1.35}.ph-res span:first-child{font-weight:800;color:#a8823f;font-size:12.5px}
+.ph-reply{width:84%;margin:0 0 16px;border:1px solid rgba(255,255,255,.6);border-radius:20px;color:rgba(255,255,255,.85);font-size:11px;padding:7px 12px;text-align:right}
+.id-grid{display:grid;grid-template-columns:minmax(260px,.8fr) 1.6fr;gap:clamp(20px,2.6vw,40px);align-items:center;margin-top:20px}
+.id-card{background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 12px 30px rgba(11,22,34,.1);border-top:4px solid #C9A86A}
+.id-card .n{font-size:14px;font-weight:800;color:#C9A86A}
+.id-card h3{font-size:24px;color:#0b1622;margin:4px 0 8px}
+.id-card p{font-size:15.5px;line-height:1.6;color:#3a4854}
+.id-card ul{margin:12px 0 0;padding:0 18px 0 0;font-size:14.5px;color:#3a4854;line-height:1.7}
+.id-card li::marker{color:#C9A86A}
+.id-art{line-height:0}.dr-svg{width:100%;height:auto;max-height:calc(100vh - 300px);border-radius:22px;box-shadow:0 18px 40px rgba(11,22,34,.18)}
+.dr-fly{animation:drFly 16s linear infinite}
+@keyframes drFly{from{transform:translate(-260px,60px)}to{transform:translate(900px,60px)}}
+.dr-bob{animation:drBob 1.6s ease-in-out infinite alternate}
+@keyframes drBob{from{transform:translateY(-5px)}to{transform:translateY(6px)}}
+.dr-banner{transform-box:fill-box;transform-origin:50% 0;animation:drSway 2.2s ease-in-out infinite alternate}
+@keyframes drSway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.dr-prop{transform-box:fill-box;transform-origin:center;animation:drProp .12s linear infinite alternate}
+@keyframes drProp{from{transform:scaleX(1)}to{transform:scaleX(.3)}}
+.dr-led{animation:drLed 1s steps(2) infinite}@keyframes drLed{50%{opacity:0}}
+.dr-wing{transform-box:fill-box;transform-origin:center;animation:drWing .5s ease-in-out infinite alternate}
+@keyframes drWing{from{transform:scaleY(1)}to{transform:scaleY(-.6)}}
+.dr-arm{transform-box:fill-box;transform-origin:50% 100%;animation:drArm .45s ease-in-out infinite alternate}
+@keyframes drArm{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.dr-bubble{transform-box:fill-box;transform-origin:0 100%;animation:drPop 2s ease-in-out infinite}
+@keyframes drPop{0%,100%{transform:scale(.92)}50%{transform:scale(1.06)}}
+.dr-cloud.c1{animation:drCloud 40s linear infinite}.dr-cloud.c2{animation:drCloud 55s linear infinite reverse}
+@keyframes drCloud{from{transform:translateX(-40px)}to{transform:translateX(60px)}}
+.dr-wave{animation:drWave 3s linear infinite}@keyframes drWave{to{transform:translateX(-40px)}}
+@media (prefers-reduced-motion:reduce){.dr-fly{animation:none;transform:translate(330px,60px)}.dr-fly *,.fest *,.ph-screen *{animation:none!important}}
+#hr-stars .star-post{display:block}#hr-stars .star-post img{width:100%;flex:none}#hr-stars .star-grid{max-width:min(1000px,calc((100vh - 400px) * 2.45));margin-inline:0}#hr-feed-intro .fest-title{font-size:clamp(64px,7.6vw,124px);line-height:1.05;font-weight:900}.ph-screen{direction:rtl}</style>
 </head>
 <body><video class="deck-bg" src="media/hero-pool.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div id="bar"></div>
 <div id="dots"></div>
 <div class="deck" id="deck">
 <!-- ===== COVER ===== -->
-  <section class="slide dark co-brand-slide" id="partnership-open" data-dot="אסטרל וארבעים ושתיים"><div class="co-brand-inner"><div class="co-brand-row reveal d1"><div class="co-logo"><img class="co-astral" src="media/aef607b7d4.png" alt="Astral Hotels"></div><svg class="co-star" viewBox="0 0 256 236" aria-hidden="true"><path fill="currentColor" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0Z"/></svg><div class="co-logo"><img class="co-agency" src="media/e6960922f8.svg" alt="ארבעים ושתיים — סושיאל, דיגיטל, קריאייטיב"></div></div></div><span class="slide-page-number" aria-label="שקף 1 מתוך 30">1 / 30</span></section>
+  <section class="slide dark co-brand-slide" id="partnership-open" data-dot="אסטרל וארבעים ושתיים"><div class="co-brand-inner"><div class="co-brand-row reveal d1"><div class="co-logo"><img class="co-astral" src="media/aef607b7d4.png" alt="Astral Hotels"></div><svg class="co-star" viewBox="0 0 256 236" aria-hidden="true"><path fill="currentColor" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0Z"/></svg><div class="co-logo"><img class="co-agency" src="media/e6960922f8.svg" alt="ארבעים ושתיים — סושיאל, דיגיטל, קריאייטיב"></div></div></div><span class="slide-page-number" aria-label="שקף 1 מתוך 31">1 / 31</span></section>
 
 <section class="slide dark" id="hero" data-dot="שער"><div class="hero-shade" aria-hidden="true"></div><div class="astral-star-trace" aria-hidden="true"><div class="star-position"><div class="star-rotor"><svg class="star-face star-outline" viewBox="-12 -12 280 260"><path pathLength="1000" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0 Z"/></svg><svg class="star-face star-white" viewBox="-12 -12 280 260"><path d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0 Z"/></svg></div></div></div>
     <div class="glowline"></div>
     <img class="brand" src="media/aef607b7d4.png" alt="Astral Hotels">
     <div class="hero-inner wrap hero-refined"><div class="hero-period">ינואר–נובמבר</div><h1><span class="hero-title-line">סיכום 2026</span><span class="hero-subtitle-line">עולים דרגה בפעילות הסושיאל</span></h1></div>
-  <img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><span class="slide-page-number" aria-label="שקף 2 מתוך 30">2 / 30</span></section>
+  <img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><span class="slide-page-number" aria-label="שקף 2 מתוך 31">2 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-feeds" data-dot="יישור קו · הפיד"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">יישור קו · האינסטגרם</div>
 <h2 class="reveal d1">מאיפה התחלנו</h2>
 <div class="feeds reveal d2"><figure class="feed-col feed-new"><figcaption><span class="feed-tag">היום</span><span class="feed-handle">@work_at_astral</span></figcaption><div class="feed-phone"><img src="media/266e9ea726.jpg" alt="הפיד הנוכחי באינסטגרם"></div><ul><li>עובדים אמיתיים כמעט בכל פוסט</li><li>סיפורי קידום והכוכבים של אסטרל</li><li>רילס ותוכן מהשטח</li></ul></figure><span class="feeds-arrow" aria-hidden="true">←</span><figure class="feed-col feed-old"><figcaption><span class="feed-tag">לפני</span><span class="feed-handle">@astral_eilat_careers</span></figcaption><div class="feed-phone"><img src="media/9ca888fa6c.jpg" alt="הפיד הקודם באינסטגרם"></div><ul><li>תמונות סטוק ותוכן כללי</li><li>ימים בינלאומיים וברכות יום הולדת</li><li>כמעט בלי עובדים אמיתיים</li></ul></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 3 מתוך 30">3 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 3 מתוך 31">3 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-problem" data-dot="האתגר · סוף 2024"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">נקודת הפתיחה · סוף 2024</div>
@@ -926,7 +999,7 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <article class="card reveal d4"><span class="n">03</span><h3>שימור הוא הבעיה האמיתית</h3><p>כל עזיבה מחזירה את הגיוס לנקודת אפס, ועולה לרשת בזמן, בכסף ובאיכות השירות.</p></article>
 </div>
 <p class="strip reveal d5">המטרה שלנו היתה ברורה: <b>לייצר גאוות יחידה סביב אסטרל כמקום עבודה</b>, בכלי הסושיאל שברשותנו.</p>
-</div><span class="slide-page-number" aria-label="שקף 4 מתוך 30">4 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 4 מתוך 31">4 / 31</span></section>
 
 <section class="slide dark hrx hrx-dark" id="hr-shift" data-dot="האסטרטגיה"><img class="brand" src="media/aef607b7d4.png" alt="Astral Hotels"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">האסטרטגיה</div>
@@ -936,44 +1009,44 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <div class="ch reveal d3"><span class="ch-k">בקמפיינים הממומנים</span><h3>פרסום משרות</h3><ul><li>מודעות לפי תפקיד ומלון</li><li>הפניה לוואטסאפ ולאתר המשרות</li></ul></div>
 <div class="ch ch-main reveal d4"><span class="ch-k">בפיד</span><h3>תוכן סושיאלי מהשטח</h3><ul><li>סרטונים מצחיקים של עובדים</li><li>הרמות לאנשים שקיבלו קידום</li><li>תוכן שעושה חשק לעבוד באילת</li></ul></div>
 </div>
-</div><span class="slide-page-number" aria-label="שקף 5 מתוך 30">5 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 5 מתוך 31">5 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-pillars" data-dot="שלושת עמודי התוכן"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מה עשינו</div>
 <h2 class="reveal d1">שלושה מהלכים שבנינו בעמוד</h2>
 <div class="cards">
-<article class="card reveal d2"><span class="n">01</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/></svg></div><h3>הוצאנו את העובדים לפרונט</h3><p>יצאנו לשטח וצילמנו חדרניות, טבחים, מלצרים ומנהלים, והפכנו אותם לפנים של העמוד. הקמנו את ״הכוכבים של אסטרל״, פינה קבועה שמכירה לקהל את העובדים.</p></article>
-<article class="card reveal d3"><span class="n">02</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4v-6H4zM10 20h4V9h-4zM16 20h4V4h-4z"/></svg></div><h3>הפכנו את הקידום ברשת לסיפור</h3><p>איתרנו עובדים שהתחילו בתפקידים זוטרים והגיעו לניהול, וסיפרנו את הדרך שלהם. למשל אודליה, שהתחילה כמלצרית והיום מנהלת משאבי אנוש.</p></article>
-<article class="card reveal d4"><span class="n">03</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 11l5-3v9l-5-3"/></svg></div><h3>הרמנו תוכנית שגרירים</h3><p>גייסנו עובדים שמצלמים בעצמם מהשטח ומראים איך זה באמת לעבוד באסטרל. שני סרטוני השגרירים הם הפוסטים המובילים של השנה בעמוד.</p></article>
+<article class="card reveal d2"><span class="n">01</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="6" r="2.7"/><path d="M3 21v-3a5.5 5.5 0 0 1 9.4-3.9"/><path d="M7 12.6l1.5 1 1.5-1v2l-1.5-1-1.5 1z"/><path d="M13 14.5l3-2.5"/><path d="M14.5 12h8"/><path d="M15.5 12a3 3 0 0 1 6 0"/><path d="M18.5 8.4v.6"/></svg></div><h3>הוצאנו את העובדים לפרונט</h3><p>יצאנו לשטח וצילמנו חדרניות, טבחים, מלצרים ומנהלים, והפכנו אותם לפנים של העמוד. הקמנו את ״הכוכבים של אסטרל״, פינה קבועה שמכירה לקהל את העובדים.</p></article>
+<article class="card reveal d3"><span class="n">02</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.2l1.4 1.2L12 3.2l1.6 2.2L15 4.2v2.3H9z"/><circle cx="12" cy="9.6" r="2.8"/><path d="M5 21v-1.5a7 7 0 0 1 14 0V21"/><path d="M9.6 14.2L12 17l2.4-2.8"/><path d="M12 17l-.9 2.6.9 1.4.9-1.4z"/></svg></div><h3>הפכנו את קידום העובדים ברשת לסיפור</h3><p>איתרנו עובדים שהתחילו בתפקידים זוטרים והגיעו לניהול, וסיפרנו את הדרך שלהם. למשל אודליה, שהתחילה כמלצרית והיום מנהלת משאבי אנוש.</p></article>
+<article class="card reveal d4"><span class="n">03</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7" r="2.7"/><path d="M2.5 21v-2.6a5.2 5.2 0 0 1 8.3-4.2"/><path d="M10.8 14.2l2.7-1.7"/><rect x="13.5" y="7.5" width="7" height="12" rx="1.6"/><circle cx="17" cy="15.6" r="1.4"/><path d="M20.5 3.2v2.6M19.2 4.5h2.6"/></svg></div><h3>הרמנו תוכנית שגרירים</h3><p>גייסנו עובדים שמצלמים בעצמם מהשטח ומראים איך זה באמת לעבוד באסטרל. שני סרטוני השגרירים הם הפוסטים המובילים של השנה בעמוד.</p></article>
 </div>
-</div><span class="slide-page-number" aria-label="שקף 6 מתוך 30">6 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 6 מתוך 31">6 / 31</span></section>
 
-<section class="slide sand hrx" id="hr-feed-intro" data-dot="מה עלה לפיד"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
+<section class="slide sand hrx fest" id="hr-feed-intro" data-dot="מה עלה לפיד"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">הפיד · 2026</div>
-<h2 class="reveal d1">בואו נראה מה עלה לפיד שלנו</h2>
-<div class="fi-row"><figure class="fi-post reveal d2"><div class="fi-img"><img src="media/feed-whatsapp.jpg" alt="פוסט מהפיד: קבוצת הוואטסאפ של הצוות"></div><figcaption><b>קבוצת הוואטסאפ של הצוות</b><span>״נו, אמרנו אווירה משפחתית״</span></figcaption></figure><figure class="fi-post reveal d3"><div class="fi-img"><img src="media/feed-milon.jpg" alt="פוסט מהפיד: מילון עברית־אסטרלית"></div><figcaption><b>מילון עברית־אסטרלית</b><span>השפה שמבינים רק מבפנים</span></figcaption></figure><figure class="fi-post reveal d4"><div class="fi-img"><img src="media/feed-room.jpg" alt="פוסט מהפיד: החדר שלכם, החדר שלנו"></div><figcaption><b>החדר שלכם, החדר שלנו</b><span>החיים של עובדי המלון, בלי פילטר</span></figcaption></figure><figure class="fi-post reveal d5"><div class="fi-img"><img src="media/feed-love.jpg" alt="פוסט מהפיד: מכתב האהבה הכי יפה"></div><figcaption><b>מכתב האהבה הכי יפה</b><span>״אני אחליף אותך במשמרת ערב״</span></figcaption></figure><figure class="fi-post reveal d6"><div class="fi-img"><img src="media/feed-atzmaut.jpg" alt="פוסט מהפיד: יום העצמאות"></div><figcaption><b>יום העצמאות</b><span>החג, מנקודת המבט של הצוות</span></figcaption></figure><figure class="fi-post reveal d6"><div class="fi-img"><img src="media/feed-odelia.jpg" alt="פוסט מהפיד: יום ראשון שמח!"></div><figcaption><b>יום ראשון שמח!</b><span>אודליה, מנהלת משאבי אנוש, ביום האישה</span></figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 7 מתוך 30">7 / 30</span></section>
+<div class="fest-stage reveal d1"><span class="fs s1">✦</span><span class="fs s2">✦</span><span class="fs s3">✧</span><span class="fs s4">✦</span><span class="fs s5">✧</span><span class="fs s6">✦</span><h2 class="fest-title">בואו נראה<br><em>מה עלה לפיד שלנו</em></h2></div>
+
+</div><span class="slide-page-number" aria-label="שקף 7 מתוך 31">7 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-stars" data-dot="הכוכבים של אסטרל"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">סדרת תוכן בפיד</div>
 <h2 class="reveal d1">הכוכבים של אסטרל</h2>
 <p class="lead reveal d2">פינה קבועה שמכירה לקהל את העובדים: מה הם עושים אצלנו, ומי הם מחוץ למשמרת.</p>
-<div class="star-grid"><figure class="star-post reveal d2"><img src="media/eefd151637.jpg" alt="פוסט מסדרת הכוכבים של אסטרל: הרצל סוגאוקר"><figcaption><b>הרצל סוגאוקר</b><span>נגר במלון אריאה כבר 15 שנה. אחרי המשמרת: מוזיקאי וכוכב טיקטוק.</span><small>יוני 2026</small></figcaption></figure><figure class="star-post reveal d3"><img src="media/ac8947dded.jpg" alt="פוסט מסדרת הכוכבים של אסטרל: קים ברנדס"><figcaption><b>קים ברנדס</b><span>איש ביטחון במלון מלכת שבא ומטפל בעיסוי. חזר לאסטרל בזכות הקשר עם המנהל שלו.</span><small>יולי 2026</small></figcaption></figure><figure class="star-post reveal d4"><img src="media/157346148f.jpg" alt="פוסט מסדרת הכוכבים של אסטרל: עדי פלד"><figcaption><b>עדי פלד</b><span>מנהלת הדרכה ורווחה רשתית, עם יותר מ־20 שנה במלונאות.</span><small>אוקטובר 2026</small></figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 8 מתוך 30">8 / 30</span></section>
+<div class="star-grid"><figure class="star-post reveal d2"><img src="media/eefd151637.jpg" alt="פוסט מסדרת הכוכבים של אסטרל: הרצל סוגאוקר"></figure><figure class="star-post reveal d3"><img src="media/ac8947dded.jpg" alt="פוסט מסדרת הכוכבים של אסטרל: קים ברנדס"></figure><figure class="star-post reveal d4"><img src="media/157346148f.jpg" alt="פוסט מסדרת הכוכבים של אסטרל: עדי פלד"></figure></div>
+</div><span class="slide-page-number" aria-label="שקף 8 מתוך 31">8 / 31</span></section>
 
 <section class="slide sand hrx vslide " id="hr-creatives" data-dot="קריאייטיב · משפחה"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · הקריאייטיב בפיד</div>
 <h2 class="reveal d1">הראנו לכולם שאצלנו עובדים עם המשפחה</h2>
 
 <div class="vs-row vs-n3"><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="אביעד, וילג׳ אונליין: 9 שנים באותו מלון"><source src="media/cr-family-aviad.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: אביעד, וילג׳ אונליין: 9 שנים באותו מלון">▶</button></div><figcaption class="vcap">אביעד, וילג׳ אונליין: 9 שנים באותו מלון</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="שחזור: איפה הם התחילו, ואיפה הם היום"><source src="media/cr-family-shichzur.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: שחזור: איפה הם התחילו, ואיפה הם היום">▶</button></div><figcaption class="vcap">שחזור: איפה הם התחילו, ואיפה הם היום</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="טרנד אסטרל: ״מה זה אחי?״"><source src="media/cr-family-trend.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: טרנד אסטרל: ״מה זה אחי?״">▶</button></div><figcaption class="vcap">טרנד אסטרל: ״מה זה אחי?״</figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 9 מתוך 30">9 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 9 מתוך 31">9 / 31</span></section>
 
 <section class="slide sand hrx vslide " id="hr-creatives-fun" data-dot="קריאייטיב · כיף בעבודה"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · וידאו</div>
 <h2 class="reveal d1">סרטוני גיוס שכיף לצפות בהם</h2>
 <p class="vs-lead reveal d1">כי צעירים רוצים לעבוד איפה שכיף, ככה זה.</p>
 <div class="vs-row vs-n3"><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="דרושים אנשים שרוצים לעבוד בקסם של מקום"><source src="media/cr-fun-kesem.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: דרושים אנשים שרוצים לעבוד בקסם של מקום">▶</button></div><figcaption class="vcap">דרושים אנשים שרוצים לעבוד בקסם של מקום</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="שנה וחצי אחרי: מנהל מחלקה באסטרל"><source src="media/cr-fun-transition.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: שנה וחצי אחרי: מנהל מחלקה באסטרל">▶</button></div><figcaption class="vcap">שנה וחצי אחרי: מנהל מחלקה באסטרל</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="דרושים אנשים שכיף לעבוד איתם. אוהבי מעליות: יתרון"><source src="media/cr-fun-elevator.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: דרושים אנשים שכיף לעבוד איתם. אוהבי מעליות: יתרון">▶</button></div><figcaption class="vcap">דרושים אנשים שכיף לעבוד איתם. אוהבי מעליות: יתרון</figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 10 מתוך 30">10 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 10 מתוך 31">10 / 31</span></section>
 
 
 <section class="slide sand hrx" id="hr-amb-prod" data-dot="שגרירים · ההפקה"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
@@ -983,48 +1056,48 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <div class="ap-steps"><div class="ap-step reveal d2"><span class="n">01</span><div><b>בחרנו שגרירים מהשטח</b><span>עובדים מכמה מלונות ומחלקות, שאוהבים מצלמה ומכירים את השטח מבפנים.</span></div></div><div class="ap-step reveal d3"><span class="n">02</span><div><b>הם קיבלו ציוד</b><span>ערכת צילום לכל שגריר, כדי שהתוכן ייראה טוב גם כשמצלמים בטלפון.</span></div></div><div class="ap-step reveal d4"><span class="n">03</span><div><b>סדנת סושיאל זריזה</b><span>27.1.26 במלון מלכת שבא: איך מצלמים, מה עובד ברילס ואיך מספרים סיפור קצר מהמשמרת.</span></div></div><div class="ap-step reveal d5"><span class="n">04</span><div><b>והם התחילו לעבוד!</b><span>השגרירים מצלמים, ואנחנו מלווים, עורכים ומעלים לעמוד.</span></div></div></div>
 <div class="ap-photos ap-n6"><figure class="ap-ph reveal d2"><img src="media/amb-prod-1.jpg" alt="ההזמנה לסדנת הסושיאל של שגרירי התוכן, 27.1.26 במלון מלכת שבא"></figure><figure class="ap-ph reveal d3"><img src="media/amb-prod-2.jpg" alt="באנר Welcome Ambassadors בכניסה לסדנה"></figure><figure class="ap-ph reveal d4"><img src="media/amb-prod-3.jpg" alt="השגרירים בסדנת הסושיאל"></figure><figure class="ap-ph reveal d5"><img src="media/amb-prod-4.jpg" alt="הדרכה במהלך הסדנה"></figure><figure class="ap-ph reveal d6"><img src="media/amb-prod-5.jpg" alt="ערכת הציוד לשגרירים"></figure><figure class="ap-ph reveal d7"><img src="media/amb-prod-6.jpg" alt="ערכת הציוד: טבעת תאורה, מיקרופון ומחברת"></figure></div>
 </div>
-</div><span class="slide-page-number" aria-label="שקף 11 מתוך 30">11 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 11 מתוך 31">11 / 31</span></section>
 
 <section class="slide sand hrx vslide " id="hr-ambassadors" data-dot="סרטוני שגרירים"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · סרטוני שגרירים</div>
 <h2 class="reveal d1">התוצאה: סרטונים 10/10</h2>
 <p class="vs-lead reveal d1">שני סרטוני השגרירים הם הפוסטים המובילים של השנה בעמוד.</p>
 <div class="vs-row vs-n4"><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="מרגיש לי שזה שלושתם"><source src="media/c1db1c2352.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: מרגיש לי שזה שלושתם">▶</button></div><figcaption class="vcap">מרגיש לי שזה שלושתם</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="קצת ג'וס במשמרת"><source src="media/a551ba26f3.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: קצת ג'וס במשמרת">▶</button></div><figcaption class="vcap">קצת ג'וס במשמרת</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="כשאני באה למנהלת עם בעיה"><source src="media/amb-manager.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: כשאני באה למנהלת עם בעיה">▶</button></div><figcaption class="vcap">כשאני באה למנהלת עם בעיה</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="כשמנהלת מתפנה ל־3.5 שניות"><source src="media/amb-break.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: כשמנהלת מתפנה ל־3.5 שניות">▶</button></div><figcaption class="vcap">כשמנהלת מתפנה ל־3.5 שניות</figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 12 מתוך 30">12 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 12 מתוך 31">12 / 31</span></section>
 
 <section class="slide sand hrx vslide " id="hr-amb-self" data-dot="סרטונים שהעובדים צילמו"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · וידאו</div>
 <h2 class="reveal d1">עוד קצת סרטונים של השגרירים שלנו</h2>
 
 <div class="vs-row vs-n4"><figure class="vcard reveal"><div class="vframe" data-drive="1noLdps1mYDEgsML1tVbfFRSQ4SQwioEk"><video preload="metadata" playsinline controls poster="media/amb-self-poster-1.jpg" aria-label="היי אודליה"><source src="media/self-odelia.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: היי אודליה">▶</button><a class="dmissing" href="https://drive.google.com/file/d/1noLdps1mYDEgsML1tVbfFRSQ4SQwioEk/view" target="_blank" rel="noopener">הסרטון עוד לא הורד לתיקייה<br>פתיחה בדרייב</a></div><figcaption class="vcap">היי אודליה</figcaption></figure><figure class="vcard reveal"><div class="vframe" data-drive="1bMCP_w4rJcO07x0UY0L-HkPQXSoI__Ry"><video preload="metadata" playsinline controls poster="media/amb-self-poster-2.jpg" aria-label="טרנד שיימינג"><source src="media/self-shaming.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: טרנד שיימינג">▶</button><a class="dmissing" href="https://drive.google.com/file/d/1bMCP_w4rJcO07x0UY0L-HkPQXSoI__Ry/view" target="_blank" rel="noopener">הסרטון עוד לא הורד לתיקייה<br>פתיחה בדרייב</a></div><figcaption class="vcap">טרנד שיימינג</figcaption></figure><figure class="vcard reveal"><div class="vframe" data-drive="126ZgdezriXlKuf8A8ztmNRVNX8vVIunB"><video preload="metadata" playsinline controls poster="media/amb-self-poster-3.jpg" aria-label="סוגי אנשים במשרד"><source src="media/self-ambassadors.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: סוגי אנשים במשרד">▶</button><a class="dmissing" href="https://drive.google.com/file/d/126ZgdezriXlKuf8A8ztmNRVNX8vVIunB/view" target="_blank" rel="noopener">הסרטון עוד לא הורד לתיקייה<br>פתיחה בדרייב</a></div><figcaption class="vcap">סוגי אנשים במשרד</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="בודקים אם הנציגים שלנו יקחו כל דבר"><source src="media/ig-amb-new.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: בודקים אם הנציגים שלנו יקחו כל דבר">▶</button></div><figcaption class="vcap">בודקים אם הנציגים שלנו יקחו כל דבר</figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 13 מתוך 30">13 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 13 מתוך 31">13 / 31</span></section>
 <section class="slide sand hrx vslide " id="hr-sample-posts" data-dot="תכנים לדוגמה · פוסטים"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · תכנים לדוגמה</div>
 <h2 class="reveal d1">פוסטים סטטיים שעושים חשק לעבוד באסטרל</h2>
 <p class="vs-lead reveal d1">מסר אחד ברור, הרבה חוויה והומור, ואת זה רואים במבט אחד.</p>
 <div class="vs-row vs-n4"><figure class="vcard reveal pcard"><a class="vframe iglink post" href="https://www.instagram.com/p/DfCyVgToHc0/" target="_blank" rel="noopener" aria-label="פתיחה באינסטגרם: ככה זה כשמרגישים בבית, בלי להביא את העבודה הביתה"><img src="media/ig-post-1.jpg" alt="ככה זה כשמרגישים בבית, בלי להביא את העבודה הביתה" loading="lazy"></a><figcaption class="vcap">ככה זה כשמרגישים בבית, בלי להביא את העבודה הביתה</figcaption></figure><figure class="vcard reveal pcard"><a class="vframe iglink post" href="https://www.instagram.com/p/DdrCuRBowEu/" target="_blank" rel="noopener" aria-label="פתיחה באינסטגרם: איפה אתם בחג? עם המשפחה"><img src="media/ig-post-2.jpg" alt="איפה אתם בחג? עם המשפחה" loading="lazy"></a><figcaption class="vcap">איפה אתם בחג? עם המשפחה</figcaption></figure><figure class="vcard reveal pcard"><a class="vframe iglink post" href="https://www.instagram.com/p/Db8LgtzI6pv/" target="_blank" rel="noopener" aria-label="פתיחה באינסטגרם: יש לכם תיק עבודות? עבודה זה לא ההפך מחופשה"><img src="media/ig-post-3.jpg" alt="יש לכם תיק עבודות? עבודה זה לא ההפך מחופשה" loading="lazy"></a><figcaption class="vcap">יש לכם תיק עבודות? עבודה זה לא ההפך מחופשה</figcaption></figure><figure class="vcard reveal pcard"><a class="vframe iglink post" href="https://www.instagram.com/p/DZKtQ0hI53_/" target="_blank" rel="noopener" aria-label="פתיחה באינסטגרם: הייטרים יגידו שזה AI"><img src="media/ig-post-4.jpg" alt="הייטרים יגידו שזה AI" loading="lazy"></a><figcaption class="vcap">הייטרים יגידו שזה AI</figcaption></figure></div>
 <p class="ig-note reveal">לחיצה על פוסט פותחת אותו באינסטגרם</p>
-</div><span class="slide-page-number" aria-label="שקף 14 מתוך 30">14 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 14 מתוך 31">14 / 31</span></section>
 <section class="slide sand hrx vslide " id="hr-sample-creative" data-dot="תכנים לדוגמה · קריאייטיב"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · וידאו</div>
-<h2 class="reveal d1">עוד סרטוני קריאייטיב</h2>
+<h2 class="reveal d1">עוד סרטונים שכיף לראות</h2>
 
 <div class="vs-row vs-n3"><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="איך לשמח עובדי משק בית ב־3 שניות"><source src="media/ig-cr-1.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: איך לשמח עובדי משק בית ב־3 שניות">▶</button></div><figcaption class="vcap">איך לשמח עובדי משק בית ב־3 שניות</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="פוב: לעבוד באסטרל, בינג׳ אילת"><source src="media/ig-cr-2.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: פוב: לעבוד באסטרל, בינג׳ אילת">▶</button></div><figcaption class="vcap">פוב: לעבוד באסטרל, בינג׳ אילת</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="מחלקים פתקים משמחים לעובדי אסטרל"><source src="media/ig-cr-3.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: מחלקים פתקים משמחים לעובדי אסטרל">▶</button></div><figcaption class="vcap">מחלקים פתקים משמחים לעובדי אסטרל</figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 15 מתוך 30">15 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 15 מתוך 31">15 / 31</span></section>
 <section class="slide sand hrx vslide " id="hr-sample-ceo" data-dot="תכנים לדוגמה · מנכ&quot;לים"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">מיתוג מעסיק · וידאו</div>
-<h2 class="reveal d1">גם המנכ&quot;לים שלנו מגייסים</h2>
+<h2 class="reveal d1">גם המנכ&quot;לים שלנו בפרונט</h2>
 <p class="vs-lead reveal d1">המנכ&quot;לים של המלונות מככבים בסרטונים, ומועמדים פוגשים את הבוס עוד לפני הראיון.</p>
 <div class="vs-row vs-n4"><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="מה אנשים חושבים שמנכ&quot;ל אסטרל מאריס עושה כל היום"><source src="media/ig-ceo-1.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: מה אנשים חושבים שמנכ&quot;ל אסטרל מאריס עושה כל היום">▶</button></div><figcaption class="vcap">מה אנשים חושבים שמנכ&quot;ל אסטרל מאריס עושה כל היום</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="מי ניצח בטרנד? במלון פאלמה"><source src="media/ig-ceo-2.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: מי ניצח בטרנד? במלון פאלמה">▶</button></div><figcaption class="vcap">מי ניצח בטרנד? במלון פאלמה</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="בוקר טוב מאסטרל נירוונה"><source src="media/ig-ceo-3.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: בוקר טוב מאסטרל נירוונה">▶</button></div><figcaption class="vcap">בוקר טוב מאסטרל נירוונה</figcaption></figure><figure class="vcard reveal"><div class="vframe"><video preload="metadata" playsinline controls aria-label="פזית בוסקילה, מנכ&quot;לית מלכת שבא"><source src="media/ig-ceo-4.mp4#t=0.5" type="video/mp4"></video><button class="playbtn" aria-label="נגן: פזית בוסקילה, מנכ&quot;לית מלכת שבא">▶</button></div><figcaption class="vcap">פזית בוסקילה, מנכ&quot;לית מלכת שבא</figcaption></figure></div>
-</div><span class="slide-page-number" aria-label="שקף 16 מתוך 30">16 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 16 מתוך 31">16 / 31</span></section>
 
 
 
 
 <section class="slide sand hrx" id="hr-budget" data-dot="התקציב"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">המדיה הממומנת · ינואר–נובמבר</div>
-<h2 class="reveal d1">פחות כסף על קידום פוסטים, יותר כסף על גיוס</h2>
-<ul class="exec reveal d1"><li><b>יותר תקציב, ורובו לגיוס</b>120 אלף ₪ ב־2026 (86 אלף ₪ ב־2025), ו־70% ממנו הלך לקמפייני גיוס.</li><li><b>קידום פוסטים יעיל יותר</b>18% פחות תקציב, 27% יותר פוסטים ו־32% יותר מעורבות.</li><li><b>גיוס בהיקף אחר</b>תקציב גיוס כפול הביא 57% יותר שיחות עם מועמדים ופי 3 כניסות לאתר המשרות.</li></ul>
+<h2 class="reveal d1">השנה השקענו יותר מדיה בגיוס, בלי לפגוע במעורבות</h2>
+<p class="bud-sum reveal d1">הגדלנו את התקציב ל־120 אלף ₪ (86 אלף ₪ ב־2025), ו־70% ממנו הלך לגיוס.<br>על קידום פוסטים הוצאנו פחות, ובכל זאת המעורבות עלתה ב־32%.</p>
 <div class="split-bars reveal d2">
 <div class="sb-row"><span class="sb-y">2025</span><div class="sb-bar"><span class="sb-boost" style="width:51%">קידום פוסטים 51%</span><span class="sb-rec" style="width:49%">גיוס 49%</span></div></div>
 <div class="sb-row"><span class="sb-y">2026</span><div class="sb-bar"><span class="sb-boost" style="width:30%">קידום פוסטים 30%</span><span class="sb-rec" style="width:70%">גיוס 70%</span></div></div>
@@ -1034,7 +1107,7 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <div class="bud-col reveal d4"><h3><span class="dot dot-rec"></span>קמפייני גיוס</h3><table class="org-t bud-t"><thead><tr><th></th><th>2025</th><th>2026</th><th>שינוי</th></tr></thead><tbody><tr class=""><th>תקציב</th><td class="y25">42 אלף ₪</td><td class="y26">84 אלף ₪</td><td><span class="chg">פי 2</span></td></tr><tr class="hl"><th>שיחות וואטסאפ עם מועמדים</th><td class="y25">4,068</td><td class="y26">6,397</td><td><span class="chg">‎+57%</span></td></tr><tr class="hl"><th>כניסות לאתר המשרות</th><td class="y25">30 אלף</td><td class="y26">92 אלף</td><td><span class="chg">פי 3</span></td></tr><tr class=""><th>עלות לכניסה לאתר</th><td class="y25">₪2.86</td><td class="y26">₪1.32</td><td><span class="chg">‎-54%</span></td></tr></tbody></table></div>
 </div>
 <p class="org-src reveal d4">מקור: Meta Ads Manager (חשבון Astral - HR) ו־Meta Business Suite · ינואר–נובמבר. מעורבות: אורגני וממומן יחד.</p>
-</div><span class="slide-page-number" aria-label="שקף 17 מתוך 30">17 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 17 מתוך 31">17 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-organic" data-dot="התוצאה · אורגני"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">התוצאה · יותר משנתיים אחרי</div>
@@ -1045,21 +1118,14 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <tbody><tr class=""><th>אנשים שראו את התוכן בלי פרסום<small>Reach אורגני · אינסטגרם</small></th><td class="y25">38 אלף</td><td class="y26">176 אלף</td><td><span class="chg">פי 4.6</span></td></tr><tr class=""><th>צפיות בתוכן בלי פרסום<small>צפיות אורגניות</small></th><td class="y25">273 אלף</td><td class="y26">613 אלף</td><td><span class="chg">פי 2.2</span></td></tr><tr class=""><th>לייקים, תגובות, שיתופים ושמירות<small>אינטראקציות אורגניות</small></th><td class="y25">1,640</td><td class="y26">7,700</td><td><span class="chg">פי 4.7</span></td></tr><tr class="hl"><th>שיתופים של התוכן לחברים</th><td class="y25">227</td><td class="y26">3,391</td><td><span class="chg">פי 15</span></td></tr><tr class=""><th>עוקבים חדשים בזכות התוכן</th><td class="y25">62</td><td class="y26">160</td><td><span class="chg">פי 2.6</span></td></tr><tr class=""><th>שיעור מעורבות<small>אינטראקציות מתוך צפיות</small></th><td class="y25">0.60%</td><td class="y26">1.26%</td><td><span class="chg">פי 2.1</span></td></tr></tbody>
 </table>
 <p class="org-src reveal d4">מקור: Meta Business Suite · אינסטגרם ופייסבוק · נתונים אורגניים בלבד, בלי קידום ממומן.</p>
-</div><span class="slide-page-number" aria-label="שקף 18 מתוך 30">18 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 18 מתוך 31">18 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-results" data-dot="התוצאה · גיוס"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
-<div class="kick reveal">התוצאה · ינואר–נובמבר 2026</div>
+<div class="kick reveal">התוצאה · ינואר–אוקטובר 2026 · לפי דוח הגיוס</div>
 <h2 class="reveal d1">יכולת הגיוס של אסטרל השתפרה פלאים</h2>
-<div class="res">
-<div class="res-hero reveal d2"><div class="big">6,397</div><div class="big-lbl">שיחות וואטסאפ עם מועמדים</div><p>כ־19 פניות של מועמדים בכל יום, בתקציב גיוס של 84 אלף ₪ (42 אלף ₪ ב־2025).</p></div>
-<div class="res-side">
-<div class="mini reveal d3"><div class="mv">&#x200e;+57%</div><div class="ml">יותר שיחות מאשר ב־2025 (4,068), כשתקציב הגיוס הוכפל</div></div>
-<div class="mini reveal d4"><div class="mv" style="direction:rtl">כ־25 ₪</div><div class="ml">עלות לפנייה אמיתית של מועמד, ירידה של כ־38% (כ־41 ₪ ב־2025)</div></div>
-<div class="mini reveal d5"><div class="mv" style="direction:rtl">92 אלף</div><div class="ml">כניסות לאתר המשרות, פי 3 מ־2025, בעלות נמוכה ב־54% לכניסה</div></div>
-</div>
-</div>
-<p class="org-src reveal d5">מקור: Meta Ads Manager · חשבון Astral - HR · ינואר–נובמבר. שיחה היא פנייה של מועמד, לא בהכרח מועמד ייחודי. עלות לפנייה אמיתית: תקציב הגיוס במטא חלקי הפניות מפייסבוק ואינסטגרם בדוח הגיוס של אסטרל, ינואר–אוקטובר (הערכה).</p>
-</div><span class="slide-page-number" aria-label="שקף 19 מתוך 30">19 / 30</span></section>
+<div class="res"> <div class="res-hero reveal d2"><div class="big">2,975</div><div class="big-lbl">פניות של מועמדים מפייסבוק ואינסטגרם</div><p>בתקציב גיוס של 75 אלף ₪ (39 אלף ₪ ב־2025).</p><small class="res-note">לפי המערכת שלנו במטא: 6,397 שיחות וואטסאפ עם מועמדים בינואר–נובמבר 2026.</small></div> <div class="res-side"> <div class="mini reveal d3"><div class="mv" style="direction:rtl">פי 3.1</div><div class="ml">יותר פניות של מועמדים מאשר ב־2025 (959)</div></div> <div class="mini reveal d4"><div class="mv" style="direction:rtl">כ־25 ₪</div><div class="ml">עלות לפנייה של מועמד, ירידה של כ־38% (כ־41 ₪ ב־2025)</div></div> <div class="mini reveal d5"><div class="mv" style="direction:rtl">92 אלף</div><div class="ml">כניסות לאתר המשרות, פי 3 מ־2025, בעלות נמוכה ב־54% לכניסה</div></div> </div> </div>
+<p class="org-src reveal d5">מקור: דוח הגיוס של אסטרל, שורת ״פייסבוק/אינסטגרם״, ינואר–אוקטובר (במרץ 2026 לא דווחו נתונים). תקציב, שיחות וכניסות לאתר: Meta Ads Manager (כניסות: ינואר–נובמבר). עלות לפנייה: תקציב הגיוס חלקי הפניות, הערכה.</p>
+</div><span class="slide-page-number" aria-label="שקף 19 מתוך 31">19 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-funnel" data-dot="פניות מהסושיאל"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">פניות של מועמדים · פייסבוק ואינסטגרם · ינואר–אוקטובר</div>
@@ -1077,7 +1143,7 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 </div>
 </div>
 <p class="org-src reveal d4">מקור: דוח הגיוס של אסטרל, שורת ״פייסבוק/אינסטגרם״ בלבד. ינואר–אפריל 2025 כולל גם פניות מאתר החברה. במרץ 2026 לא דווחו נתונים.</p>
-</div><span class="slide-page-number" aria-label="שקף 20 מתוך 30">20 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 20 מתוך 31">20 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-tools" data-dot="הסושיאל מול כלי הגיוס"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">פניות וגיוסים בפועל לפי כלי · ינואר–אוקטובר</div>
@@ -1100,15 +1166,15 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 </div>
 </div>
 <p class="org-src reveal d4">מקור: דוח הגיוס של אסטרל. במרץ 2026 לא דווחו נתונים לאף כלי, ולכן 2026 כוללת 9 חודשים מדווחים. לא כולל קמפייני שפות (ערבית, רוסית, אנגלית), שמדווחים בנפרד. גויסו בפועל = ״התקבלו״ בדוח.</p>
-</div><span class="slide-page-number" aria-label="שקף 21 מתוך 30">21 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 21 מתוך 31">21 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-signs" data-dot="גאוות יחידה · התגובות"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">גאוות יחידה · מהתגובות בפיד</div>
 <h2 class="reveal d1">ככה מגיבים לתוכן שלנו</h2>
 <p class="cm-lead reveal d1">עמיתים ובני משפחה מפרגנים, ומועמדים שואלים איך מצטרפים.</p>
-<div class="cm-row"><figure class="cm reveal d2"><figcaption>רילס עם איילה חן מועלם, מנכ&quot;לית אריאה</figcaption><div class="cm-shot"><img src="media/cm-ayala.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה"></div></figure><figure class="cm reveal d3"><figcaption>הכוכבים של אסטרל: עדי פלד, מנהלת הדרכה ורווחה</figcaption><div class="cm-shot"><img src="media/cm-adi.png" alt="צילום מסך של תגובות: הכוכבים של אסטרל: עדי פלד, מנהלת הדרכה ורווחה"></div></figure><figure class="cm reveal d4"><figcaption>גלינה, שעלתה מקזחסטן לאילת</figcaption><div class="cm-shot"><img src="media/cm-galina.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת"></div></figure><figure class="cm reveal d5"><figcaption>רילס שגרירים, הפוסט המוביל של השנה</figcaption><div class="cm-shot"><img src="media/cm-kim.png" alt="צילום מסך של תגובות: רילס שגרירים, הפוסט המוביל של השנה"></div></figure></div>
+<div class="cm-row"><figure class="cm reveal d2"><figcaption>רילס עם איילה חן מועלם, מנכ&quot;לית אריאה</figcaption><div class="cm-list"><img class="cm-c" src="media/cm-ayala-1.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה, תגובה 1"><img class="cm-c" src="media/cm-ayala-2.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה, תגובה 2"><img class="cm-c" src="media/cm-ayala-3.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה, תגובה 3"><img class="cm-c" src="media/cm-ayala-4.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה, תגובה 4"><img class="cm-c" src="media/cm-ayala-5.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה, תגובה 5"><img class="cm-c" src="media/cm-ayala-6.png" alt="צילום מסך של תגובות: רילס עם איילה חן מועלם, מנכ&quot;לית אריאה, תגובה 6"></div></figure><figure class="cm reveal d3"><figcaption>הכוכבים של אסטרל: עדי פלד, מנהלת הדרכה ורווחה</figcaption><div class="cm-list"><img class="cm-c" src="media/cm-adi-1.png" alt="צילום מסך של תגובות: הכוכבים של אסטרל: עדי פלד, מנהלת הדרכה ורווחה, תגובה 1"><img class="cm-c" src="media/cm-adi-2.png" alt="צילום מסך של תגובות: הכוכבים של אסטרל: עדי פלד, מנהלת הדרכה ורווחה, תגובה 2"></div></figure><figure class="cm reveal d4"><figcaption>גלינה, שעלתה מקזחסטן לאילת</figcaption><div class="cm-list"><img class="cm-c" src="media/cm-galina-1.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת, תגובה 1"><img class="cm-c" src="media/cm-galina-2.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת, תגובה 2"><img class="cm-c" src="media/cm-galina-3.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת, תגובה 3"><img class="cm-c" src="media/cm-galina-4.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת, תגובה 4"><img class="cm-c" src="media/cm-galina-5.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת, תגובה 5"><img class="cm-c" src="media/cm-galina-6.png" alt="צילום מסך של תגובות: גלינה, שעלתה מקזחסטן לאילת, תגובה 6"></div></figure><figure class="cm reveal d5"><figcaption>רילס שגרירים, הפוסט המוביל של השנה</figcaption><div class="cm-list"><img class="cm-c" src="media/cm-kim-1.png" alt="צילום מסך של תגובות: רילס שגרירים, הפוסט המוביל של השנה, תגובה 1"><img class="cm-c" src="media/cm-kim-2.png" alt="צילום מסך של תגובות: רילס שגרירים, הפוסט המוביל של השנה, תגובה 2"><img class="cm-c" src="media/cm-kim-3.png" alt="צילום מסך של תגובות: רילס שגרירים, הפוסט המוביל של השנה, תגובה 3"><img class="cm-c" src="media/cm-kim-4.png" alt="צילום מסך של תגובות: רילס שגרירים, הפוסט המוביל של השנה, תגובה 4"><img class="cm-c" src="media/cm-kim-5.png" alt="צילום מסך של תגובות: רילס שגרירים, הפוסט המוביל של השנה, תגובה 5"></div></figure></div>
 <p class="org-src reveal d6">צילומי מסך של תגובות ציבוריות בעמוד @work_at_astral, 2026.</p>
-</div><span class="slide-page-number" aria-label="שקף 22 מתוך 30">22 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 22 מתוך 31">22 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-competitors" data-dot="המתחרים"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">המתחרים · עמודי הגיוס באינסטגרם · ינואר–אוקטובר 2026</div>
@@ -1122,14 +1188,14 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <div><b>תמהיל תוכן רחב סביב העובדים</b><span>סיפורי קידום, הכוכבים של אסטרל, תוכן שגרירים והומור מהשטח.</span></div>
 </div>
 <p class="org-src reveal d4">מקור: נתונים ציבוריים מאינסטגרם על כל הפוסטים שעלו בינואר–אוקטובר 2026. אינטראקציות: לייקים ותגובות. מספר המלונות בישראל לפי אתרי הרשתות ופרסומים, 2026. לפתאל אין עמוד גיוס כללי, ולכן מוצג עמוד צוות הבידור.</p>
-</div><span class="slide-page-number" aria-label="שקף 23 מתוך 30">23 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 23 מתוך 31">23 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-comp-feeds" data-dot="הפידים של המתחרים"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">המתחרים · הפידים זה לצד זה · ינואר–אוקטובר 2026</div>
 <h2 class="reveal d1">ככה נראים עמודי הגיוס של הרשתות</h2>
 <div class="cf-row reveal d2"><figure class="cf cf-me"><figcaption><b>אסטרל</b><span>@work_at_astral</span></figcaption><div class="cf-phone"><img src="media/f4a18ca23d.jpg" alt="הפיד של אסטרל באינסטגרם"></div><dl><div><dt>עוקבים</dt><dd>536</dd></div><div><dt>פוסטים</dt><dd>78</dd></div><div><dt>אינטראקציות לפוסט</dt><dd>31</dd></div><div class="cf-er"><dt>מלונות ברשת</dt><dd>7</dd></div></dl></figure><figure class="cf"><figcaption><b>ישרוטל</b><span>@isrotel_jobs</span></figcaption><div class="cf-phone"><img src="media/94d86ad681.jpg" alt="הפיד של ישרוטל באינסטגרם"></div><dl><div><dt>עוקבים</dt><dd>3,160</dd></div><div><dt>פוסטים</dt><dd>92</dd></div><div><dt>אינטראקציות לפוסט</dt><dd>35</dd></div><div class="cf-er"><dt>מלונות ברשת</dt><dd>27</dd></div></dl></figure><figure class="cf"><figcaption><b>דן</b><span>@work_at_dan</span></figcaption><div class="cf-phone"><img src="media/18eb4d3152.jpg" alt="הפיד של דן באינסטגרם"></div><dl><div><dt>עוקבים</dt><dd>1,395</dd></div><div><dt>פוסטים</dt><dd>3</dd></div><div><dt>אינטראקציות לפוסט</dt><dd>33</dd></div><div class="cf-er"><dt>מלונות ברשת</dt><dd>16</dd></div></dl></figure><figure class="cf"><figcaption><b>פתאל · בידור</b><span>@bidur_fattal</span></figcaption><div class="cf-phone"><img src="media/81df80b148.jpg" alt="הפיד של פתאל · בידור באינסטגרם"></div><dl><div><dt>עוקבים</dt><dd>3,741</dd></div><div><dt>פוסטים</dt><dd>31</dd></div><div><dt>אינטראקציות לפוסט</dt><dd>75</dd></div><div class="cf-er"><dt>מלונות ברשת</dt><dd><bdi dir="ltr">35+</bdi></dd></div></dl></figure></div>
 <p class="org-src reveal d3">צילומי מסך מאינסטגרם, נובמבר 2026. אינטראקציות: לייקים ותגובות. מספר המלונות בישראל.</p>
-</div><span class="slide-page-number" aria-label="שקף 24 מתוך 30">24 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 24 מתוך 31">24 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-tiktok" data-dot="טיקטוק · המתחרים"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">טיקטוק · אסטרל מול רשתות המלונות</div>
@@ -1138,7 +1204,7 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <table class="org-t comp-t tt-t reveal d2"><thead><tr><th>חשבון בטיקטוק</th><th>סוג</th><th>עוקבים</th><th>לייקים</th><th>סרטונים</th><th>לייקים לסרטון</th></tr></thead><tbody><tr class="hl"><th>אסטרל<small><bdi dir="ltr">@work_at_astral</bdi></small></th><td><span class="tt-type">גיוס</span></td><td>96</td><td>2,321</td><td>58</td><td class="y26">40</td></tr><tr class=""><th>פתאל · בידור<small><bdi dir="ltr">@bidur_fattal</bdi></small></th><td><span class="tt-type">גיוס לצוותי בידור</span></td><td>9,780</td><td>119.1K</td><td>211</td><td class="y26">564</td></tr><tr class=""><th>ישרוטל<small><bdi dir="ltr">@isroteljobs</bdi></small></th><td><span class="tt-type">גיוס</span></td><td>1,302</td><td>14.2K</td><td>129</td><td class="y26">110</td></tr></tbody></table>
 <div class="tt-why reveal d3"><b>למה שווה לנו להיכנס?</b><span>בניסוי שלנו בינואר, אינטראקציה בטיקטוק עלתה <bdi>1.63 ₪</bdi> מול <bdi>3.96 ₪</bdi> במטא: זול פי 2.4. הקהל הצעיר שאנחנו מחפשים כבר שם, וחשבון הגיוס של בידור פתאל צבר כבר כמעט 10 אלף עוקבים.</span></div>
 <p class="org-src reveal d4">מקור: נתונים ציבוריים מהפרופילים בטיקטוק, 15 בנובמבר 2026 (מצטבר מאז פתיחת החשבון). מוצגים רק חשבונות גיוס. לדן לא נמצא חשבון גיוס בטיקטוק.</p>
-</div><span class="slide-page-number" aria-label="שקף 25 מתוך 30">25 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 25 מתוך 31">25 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-tiktok-test" data-dot="טיקטוק · הניסוי בינואר"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">טיקטוק · הניסוי שלנו · ינואר 2026</div>
@@ -1152,23 +1218,23 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <div class="tt-vids"><figure class="vcard reveal"><div class="vframe" data-drive="1Uw_dHaJQ-lZswgEfh-8tYsyCZIthtic7"><video preload="metadata" playsinline controls aria-label="סרטון טיקטוק 1"><source src="media/tiktok-1.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: סרטון טיקטוק 1">▶</button><a class="dmissing" href="https://drive.google.com/file/d/1Uw_dHaJQ-lZswgEfh-8tYsyCZIthtic7/view" target="_blank" rel="noopener">הסרטון עוד לא הורד לתיקייה<br>פתיחה בדרייב</a></div><figcaption class="vcap">פוב בסטי</figcaption></figure><figure class="vcard reveal"><div class="vframe" data-drive="17cjtQwQfMDiPSMTeLKCD-F647tHyiHax"><video preload="metadata" playsinline controls aria-label="סרטון טיקטוק 2"><source src="media/tiktok-2.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: סרטון טיקטוק 2">▶</button><a class="dmissing" href="https://drive.google.com/file/d/17cjtQwQfMDiPSMTeLKCD-F647tHyiHax/view" target="_blank" rel="noopener">הסרטון עוד לא הורד לתיקייה<br>פתיחה בדרייב</a></div><figcaption class="vcap">פוב עובד חפשן</figcaption></figure><figure class="vcard reveal"><div class="vframe" data-drive="1s9j3ROQ4N-d5u38_8lxO1QaVGPRwMKAh"><video preload="metadata" playsinline controls aria-label="סרטון טיקטוק 3"><source src="media/tiktok-3.mp4" type="video/mp4"></video><button class="playbtn" aria-label="נגן: סרטון טיקטוק 3">▶</button><a class="dmissing" href="https://drive.google.com/file/d/1s9j3ROQ4N-d5u38_8lxO1QaVGPRwMKAh/view" target="_blank" rel="noopener">הסרטון עוד לא הורד לתיקייה<br>פתיחה בדרייב</a></div><figcaption class="vcap">היי אודליה</figcaption></figure></div>
 </div>
 <p class="org-src reveal d5">מקור: דוח TikTok Ads של אסטרל · 5 קמפייני צפיות בינואר 2026 (הקמפיין היעיל: ״מנהלת חיילת״, ⁦1.0 אג׳⁩ לצפייה של 6 שניות). אינטראקציה בטיקטוק = לייקים, תגובות ושיתופים, ההגדרה אינה זהה לחלוטין ל־Interactions במטא.</p>
-</div><span class="slide-page-number" aria-label="שקף 26 מתוך 30">26 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 26 מתוך 31">26 / 31</span></section>
 
 
 <section class="slide sand hrx" id="hr-measure" data-dot="מה נמדוד ב־2027"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">2027 · מדידה</div>
 <h2 class="reveal d1">מ־2027 נמדוד גם את ההשפעה על העובדים</h2>
 <p class="ms-lead reveal d1">הסושיאל בנה גאוות יחידה. השלב הבא הוא לחבר את זה לנתונים של שימור וקליטה.</p>
-<div class="cards ms-cards"><article class="card reveal d2"><span class="n">01</span><h3>מאיפה הגיעו העובדים</h3><p>שאלת ״איך שמעת עלינו?״ בשיחת הוואטסאפ ובטופס הקליטה. כך נדע כמה מהעובדים שנקלטו הגיעו דרך הסושיאל.</p></article><article class="card reveal d3"><span class="n">02</span><h3>כמה העובדים גאים במקום</h3><p>סקר דופק קצר פעמיים בשנה: האם אתה גאה לעבוד באסטרל, והאם היית ממליץ לחבר.</p></article><article class="card reveal d4"><span class="n">03</span><h3>כמה זמן העובדים נשארים</h3><p>נתוני תחלופה וותק מה־HR בכל רבעון. הרבעון הראשון של 2027 יהיה נקודת הבסיס.</p></article></div>
-<div class="ms-ask reveal d5"><b>מה אנחנו צריכים מכם</b><span>שותף ב־HR שירכז את נתוני הקליטה והתחלופה, ואישור להוסיף את השאלות לתהליך הגיוס ולסקר העובדים.</span></div>
-</div><span class="slide-page-number" aria-label="שקף 27 מתוך 30">27 / 30</span></section>
+<div class="ms-grid"><div class="ms-main"><div class="cards ms-cards"><article class="card reveal d2"><span class="n">01</span><h3>מאיפה הגיעו העובדים</h3><p>שאלת ״איך שמעת עלינו?״ בשיחת הוואטסאפ ובטופס הקליטה. כך נדע כמה מהעובדים שנקלטו הגיעו דרך הסושיאל.</p></article><article class="card reveal d3"><span class="n">02</span><h3>כמה העובדים גאים במקום</h3><p>סקר דופק קצר פעמיים בשנה: האם אתה גאה לעבוד באסטרל, והאם היית ממליץ לחבר.</p></article><article class="card reveal d4"><span class="n">03</span><h3>כמה זמן העובדים נשארים</h3><p>נתוני תחלופה וותק מה־HR בכל רבעון. הרבעון הראשון של 2027 יהיה נקודת הבסיס.</p></article></div>
+<div class="ms-ask reveal d5"><b>מה אנחנו צריכים מכם</b><span>שותף ב־HR שירכז את נתוני הקליטה והתחלופה, ואישור להוסיף את השאלות לתהליך הגיוס ולסקר העובדים.</span></div></div><div class="ms-phone reveal d3" aria-label="הדמיה: סטורי באינסטגרם עם סקר ״איך אנחנו בסושיאל?״"><div class="ph-notch"></div><div class="ph-screen"><div class="ph-bars"><i class="on"></i><i class="on"></i><i class="run"></i><i></i></div><div class="ph-user"><img src="media/411ad1fcab.svg" alt=""><b>work_at_astral</b><span>2 ש׳</span></div><div class="ph-glow"></div><div class="ph-sticker"><div class="ph-q">איך אנחנו בסושיאל?</div><div class="ph-track"><div class="ph-fill"></div><div class="ph-thumb">😍</div></div><div class="ph-res"><span>גררו את האימוג׳י</span><span>סקר עובדים · 2027</span></div></div><div class="ph-reply">שליחת הודעה</div></div></div></div>
+</div><span class="slide-page-number" aria-label="שקף 27 מתוך 31">27 / 31</span></section>
 
 <section class="slide dark hrx hrx-dark" id="hr-conclusions" data-dot="המסקנות"><img class="brand" src="media/aef607b7d4.png" alt="Astral Hotels"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">המסקנות · 2026</div>
 <h2 class="reveal d1">ההחלטה מסוף 2024 הוכיחה את עצמה.<br><span class="gold">פחות כסף על קידום, הרבה יותר תוצאות.</span></h2>
 <div class="cc-grid"><div class="cc reveal d2"><span class="cc-v">פי 4.6</span><b>יותר אנשים ראו את התוכן, בלי לשלם על זה</b><span>176 אלף איש באורגני, כשתקציב קידום הפוסטים ירד ב־18%.</span></div><div class="cc reveal d3"><span class="cc-v">פי 15</span><b>העובדים משתפים את התוכן לחברים</b><span>3,391 שיתופים מול 227. ככה בדיוק נולד מועמד חדש.</span></div><div class="cc reveal d4"><span class="cc-v">פי 3.1</span><b>יותר מועמדים פנו דרך הסושיאל</b><span><bdi>2,975</bdi> פניות מפייסבוק ואינסטגרם, מול <bdi>959</bdi> ב־2025 (ינואר–אוקטובר).</span></div><div class="cc reveal d5"><span class="cc-v"><bdi>&#x200e;-54%</bdi></span><b>כל שקל עובד קשה יותר</b><span>העלות לכניסה לאתר המשרות ירדה מ־<bdi>2.86 ₪</bdi> ל־<bdi>1.32 ₪</bdi>, והכניסות עלו פי 3.</span></div><div class="cc reveal d6"><span class="cc-v">31 <small class="cc-unit">אינטראקציות לפוסט</small></span><b>מעורבות של רשת גדולה, בגודל של רשת קטנה</b><span>31 אינטראקציות לפוסט, כמו ישרוטל (35) ודן (33), עם 7 מלונות בלבד.</span></div><div class="cc reveal d6"><span class="cc-v">פי 2.4</span><b>מצאנו את המנוע הבא</b><span>בטיקטוק אינטראקציה זולה פי 2.4 ממטא, והשגרירים כבר מייצרים את התוכן שמתאים לשם.</span></div></div>
 <p class="cc-strip reveal d6">העובדים הפכו לפנים של אסטרל, והם אלה שמביאים את העובדים הבאים. <b>זה הבסיס שעליו נבנה את 2027.</b></p>
-</div><span class="slide-page-number" aria-label="שקף 28 מתוך 30">28 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 28 מתוך 31">28 / 31</span></section>
 
 <section class="slide sand hrx" id="hr-next" data-dot="סיכום ומה הלאה"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
 <div class="kick reveal">לסיכום</div>
@@ -1187,9 +1253,58 @@ h1,h2,h3,h4,.num{font-weight:700!important}body,body *{font-family:"Open Sans",A
 <li>למדוד יחד עם HR את ההשפעה על שימור העובדים</li>
 </ul></div>
 </div>
-</div><span class="slide-page-number" aria-label="שקף 29 מתוך 30">29 / 30</span></section>
+</div><span class="slide-page-number" aria-label="שקף 29 מתוך 31">29 / 31</span></section>
+<section class="slide sand hrx" id="hr-ideas" data-dot="רעיונות ל־2027"><img class="brand hr-brand" alt="Work at Astral Hotels" src="media/411ad1fcab.svg"><img class="agency-signature" src="media/8974e87165.svg" alt="לוגו משרד הפרסום"><div class="wrap">
+<div class="kick reveal">2027 · רעיונות</div>
+<h2 class="reveal d1">רעיונות ל־2027</h2>
+<div class="id-grid"><div class="id-card reveal d2"><span class="n">01</span><h3>רחפן גיוס מעל הטיילת</h3><p>רחפן עם שלט ״אסטרל מגייסים עובדים!״ שטס בין המלונות באילת. אורחים ועוברים ושבים מצלמים אותו בעצמם, והתוכן מגיע לסושיאל ואולי גם לחדשות.</p><ul><li>מצטלם לבד, ומייצר תוכן אורגני</li><li>מראה את כל מלונות הרשת בטיסה אחת</li><li>קורץ, מצחיק וזכיר</li></ul></div><div class="id-art reveal d3"><svg class="dr-svg" viewBox="0 0 820 430" role="img" aria-label="המחשה: רחפן עם שלט אסטרל מגייסים עובדים טס מעל המלונות באילת">
+<defs><linearGradient id="drSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd3ec"/><stop offset=".75" stop-color="#f6e7c8"/></linearGradient>
+<linearGradient id="drSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6c9"/><stop offset="1" stop-color="#1d6f93"/></linearGradient>
+<clipPath id="drClip"><rect width="820" height="430" rx="22"/></clipPath></defs>
+<g clip-path="url(#drClip)">
+<rect width="820" height="430" fill="url(#drSky)"/>
+<circle cx="690" cy="80" r="38" fill="#ffd977"/><circle cx="690" cy="80" r="56" fill="#ffd977" opacity=".25"/>
+<g class="dr-cloud c1" fill="#fff" opacity=".9"><ellipse cx="120" cy="70" rx="44" ry="15"/><ellipse cx="150" cy="60" rx="30" ry="16"/></g>
+<g class="dr-cloud c2" fill="#fff" opacity=".8"><ellipse cx="470" cy="50" rx="38" ry="12"/><ellipse cx="495" cy="42" rx="24" ry="13"/></g>
+<path d="M0 250 Q120 205 240 236 T480 228 T820 238 V300 H0Z" fill="#c9a77a" opacity=".55"/>
+<g class="dr-hotels">
+<rect x="40" y="170" width="110" height="160" rx="4" fill="#fbf6ec"/><rect x="40" y="170" width="110" height="12" fill="#C9A86A"/>
+<rect x="175" y="120" width="90" height="210" rx="4" fill="#ffffff"/><rect x="175" y="120" width="90" height="10" fill="#0b1622"/>
+<rect x="290" y="190" width="130" height="140" rx="4" fill="#f3ead8"/><rect x="290" y="190" width="130" height="12" fill="#C9A86A"/>
+<rect x="445" y="140" width="100" height="190" rx="4" fill="#ffffff"/><rect x="445" y="140" width="100" height="10" fill="#1d6f93"/>
+<rect x="570" y="180" width="120" height="150" rx="4" fill="#fbf6ec"/><rect x="570" y="180" width="120" height="12" fill="#0b1622"/>
+<rect x="712" y="150" width="80" height="180" rx="4" fill="#ffffff"/><rect x="712" y="150" width="80" height="10" fill="#C9A86A"/>
+<g fill="#8fc7de" opacity=".85">
+<rect x="54" y="195" width="16" height="12" rx="2"/><rect x="87" y="195" width="16" height="12" rx="2"/><rect x="120" y="195" width="16" height="12" rx="2"/><rect x="54" y="225" width="16" height="12" rx="2"/><rect x="87" y="225" width="16" height="12" rx="2"/><rect x="120" y="225" width="16" height="12" rx="2"/><rect x="54" y="255" width="16" height="12" rx="2"/><rect x="120" y="255" width="16" height="12" rx="2"/>
+<rect x="188" y="145" width="14" height="12" rx="2"/><rect x="213" y="145" width="14" height="12" rx="2"/><rect x="238" y="145" width="14" height="12" rx="2"/><rect x="188" y="175" width="14" height="12" rx="2"/><rect x="238" y="175" width="14" height="12" rx="2"/><rect x="188" y="205" width="14" height="12" rx="2"/><rect x="213" y="205" width="14" height="12" rx="2"/><rect x="238" y="205" width="14" height="12" rx="2"/><rect x="213" y="235" width="14" height="12" rx="2"/>
+<rect x="305" y="215" width="18" height="12" rx="2"/><rect x="340" y="215" width="18" height="12" rx="2"/><rect x="375" y="215" width="18" height="12" rx="2"/><rect x="305" y="245" width="18" height="12" rx="2"/><rect x="375" y="245" width="18" height="12" rx="2"/>
+<rect x="460" y="165" width="16" height="12" rx="2"/><rect x="488" y="165" width="16" height="12" rx="2"/><rect x="516" y="165" width="16" height="12" rx="2"/><rect x="460" y="195" width="16" height="12" rx="2"/><rect x="516" y="195" width="16" height="12" rx="2"/><rect x="460" y="225" width="16" height="12" rx="2"/><rect x="488" y="225" width="16" height="12" rx="2"/>
+<rect x="584" y="205" width="18" height="12" rx="2"/><rect x="620" y="205" width="18" height="12" rx="2"/><rect x="656" y="205" width="18" height="12" rx="2"/><rect x="584" y="235" width="18" height="12" rx="2"/><rect x="656" y="235" width="18" height="12" rx="2"/>
+<rect x="724" y="175" width="14" height="12" rx="2"/><rect x="752" y="175" width="14" height="12" rx="2"/><rect x="724" y="205" width="14" height="12" rx="2"/><rect x="752" y="205" width="14" height="12" rx="2"/><rect x="752" y="235" width="14" height="12" rx="2"/>
+</g></g>
+<g class="dr-waver"><rect x="335" y="246" width="22" height="3" fill="#0b1622"/><circle cx="346" cy="236" r="5" fill="#f1c9a5"/><path d="M346 241v8" stroke="#0b1622" stroke-width="3"/>
+<path class="dr-arm" d="M346 243l-9-9M346 243l9-9" stroke="#0b1622" stroke-width="2.4" stroke-linecap="round"/>
+<g class="dr-bubble"><rect x="352" y="198" width="66" height="26" rx="13" fill="#fff" stroke="#C9A86A" stroke-width="1.5"/><path d="M362 223l-6 9 12-7z" fill="#fff"/><text x="385" y="216" text-anchor="middle" direction="rtl" font-family="Heebo,Arial" font-weight="800" font-size="13" fill="#0b1622">אני! אני!</text></g></g>
+<g fill="#2f7a4a"><path d="M130 330c4-40 2-70-6-95" stroke="#7a5a35" stroke-width="5" fill="none"/><path d="M124 236c-20-6-34 0-44 10 16-4 30-2 44-10zM124 236c-6-16-20-24-36-24 12 6 22 14 36 24zM124 236c10-14 26-18 40-16-14 4-26 8-40 16zM124 236c18-4 32 2 40 14-14-6-26-8-40-14z"/>
+<path d="M690 330c-3-36 0-62 8-84" stroke="#7a5a35" stroke-width="5" fill="none"/><path d="M698 246c-20-6-34 0-44 10 16-4 30-2 44-10zM698 246c-6-16-20-24-36-24 12 6 22 14 36 24zM698 246c10-14 26-18 40-16-14 4-26 8-40 16zM698 246c18-4 32 2 40 14-14-6-26-8-40-14z"/></g>
+<rect y="330" width="820" height="14" fill="#e9d6b0"/>
+<rect y="344" width="820" height="90" fill="url(#drSea)"/>
+<path class="dr-wave" d="M0 362 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#bfe6f3" stroke-width="2" fill="none" opacity=".7"/>
+<g class="dr-fly"><g class="dr-bob">
+<g class="dr-banner"><path d="M44 30 L18 74 M104 30 L130 74" stroke="#0b1622" stroke-width="1.3"/>
+<rect x="-34" y="72" width="216" height="46" rx="8" fill="#fff" stroke="#C9A86A" stroke-width="3"/>
+<text x="74" y="101" text-anchor="middle" direction="rtl" font-family="Heebo,Arial" font-weight="900" font-size="18" fill="#0b1622">אסטרל מגייסים עובדים!</text></g>
+<rect x="44" y="18" width="60" height="16" rx="7" fill="#0b1622"/><circle cx="74" cy="34" r="5" fill="#C9A86A"/><circle cx="74" cy="34" r="2" fill="#0b1622"/>
+<path d="M44 22 L14 14 M104 22 L134 14" stroke="#0b1622" stroke-width="4" stroke-linecap="round"/>
+<ellipse class="dr-prop" cx="14" cy="10" rx="18" ry="3" fill="#0b1622" opacity=".55"/><ellipse class="dr-prop" cx="134" cy="10" rx="18" ry="3" fill="#0b1622" opacity=".55"/>
+<circle cx="98" cy="26" r="2" fill="#ff5b5b" class="dr-led"/>
+</g>
+<g class="dr-gull" transform="translate(-70 40)"><path class="dr-wing" d="M0 10 q10-12 20 0 q10-12 20 0" stroke="#40505c" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<text x="22" y="-4" font-family="Heebo,Arial" font-weight="900" font-size="16" fill="#0b1622">?</text></g></g>
+</g></svg></div></div>
+</div><span class="slide-page-number" aria-label="שקף 30 מתוך 31">30 / 31</span></section>
 
-<section class="slide dark" id="hr-thanks" data-dot="תודה"><div class="th-inner"><div class="th-logos reveal d1"><img class="th-astral" src="media/aef607b7d4.png" alt="Astral Hotels"><svg class="th-star" viewBox="0 0 256 236" aria-hidden="true"><path fill="currentColor" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0Z"/></svg><img class="th-agency" src="media/e6960922f8.svg" alt="ארבעים ושתיים · סושיאל, דיגיטל, קריאייטיב"></div><h2 class="th-title reveal d2">תודה</h2><p class="th-sub reveal d3">על האמון, על השותפות ועל שנה של עבודה משותפת.</p><p class="th-note reveal d4">תודה מיוחדת לצוות משאבי האנוש של אסטרל, ולעובדים שהסכימו לעמוד מול המצלמה ולספר את הסיפור שלהם.</p><div class="th-rule reveal d4"></div><p class="th-next reveal d5">ממשיכים יחד ל־2027</p></div><span class="slide-page-number" aria-label="שקף 30 מתוך 30">30 / 30</span></section>
+<section class="slide dark" id="hr-thanks" data-dot="תודה"><div class="th-inner"><div class="th-logos reveal d1"><img class="th-astral" src="media/aef607b7d4.png" alt="Astral Hotels"><svg class="th-star" viewBox="0 0 256 236" aria-hidden="true"><path fill="currentColor" d="M128 0 C108 56 75 90 0 118 C73 144 108 181 128 236 C151 178 189 143 256 118 C184 91 151 55 128 0Z"/></svg><img class="th-agency" src="media/e6960922f8.svg" alt="ארבעים ושתיים · סושיאל, דיגיטל, קריאייטיב"></div><h2 class="th-title reveal d2">תודה</h2><p class="th-sub reveal d3">על האמון, על השותפות ועל שנה של עבודה משותפת.</p><p class="th-note reveal d4">תודה מיוחדת לצוות משאבי האנוש של אסטרל, ולעובדים שהסכימו לעמוד מול המצלמה ולספר את הסיפור שלהם.</p><div class="th-rule reveal d4"></div><p class="th-next reveal d5">ממשיכים יחד ל־2027</p></div><span class="slide-page-number" aria-label="שקף 31 מתוך 31">31 / 31</span></section>
 </div>
 <script>
   const deck=document.getElementById('deck');
@@ -1256,5 +1371,22 @@ const fb=()=>{if(done)return;done=true;fetch(url).then(r=>{if(!r.ok)throw 0;retu
 s.addEventListener('error',fb);v.addEventListener('error',fb);
 setTimeout(()=>{if(v.readyState===0&&v.networkState===3)fb()},4000);
 const b=v.parentElement.querySelector('.playbtn');if(b)b.addEventListener('click',()=>{v.__want=true;if(v.readyState===0)fb()},{capture:true});});})();</script><script>/* a video whose file is not in media/ yet: show a link to Drive instead */
-document.querySelectorAll('.vframe[data-drive] video').forEach(v=>{const f=v.parentElement;const s=v.querySelector('source');const miss=()=>{if(f.classList.contains('missing'))return;setTimeout(()=>{if(v.readyState===0)f.classList.add('missing')},location.protocol==='file:'?0:6000)};s&&s.addEventListener('error',miss);v.addEventListener('error',miss);setTimeout(()=>{if(v.readyState===0)f.classList.add('missing')},location.protocol==='file:'?1500:8000);});</script><script>/* keep the background video playing */(()=>{const b=document.querySelector(".deck-bg");if(!b)return;b.defaultPlaybackRate=b.playbackRate=0.5;b.addEventListener("loadedmetadata",()=>{b.playbackRate=0.5});const p=()=>{if(document.visibilityState==="visible")b.play().catch(()=>{})};document.addEventListener("visibilitychange",p);addEventListener("pageshow",p);p()})();</script></body>
+document.querySelectorAll('.vframe[data-drive] video').forEach(v=>{const f=v.parentElement;const s=v.querySelector('source');const miss=()=>{if(f.classList.contains('missing'))return;setTimeout(()=>{if(v.readyState===0)f.classList.add('missing')},location.protocol==='file:'?0:6000)};s&&s.addEventListener('error',miss);v.addEventListener('error',miss);setTimeout(()=>{if(v.readyState===0)f.classList.add('missing')},location.protocol==='file:'?1500:8000);});</script><script>/* keep the background video playing */(()=>{const b=document.querySelector(".deck-bg");if(!b)return;b.defaultPlaybackRate=b.playbackRate=0.5;b.addEventListener("loadedmetadata",()=>{b.playbackRate=0.5});const p=()=>{if(document.visibilityState==="visible")b.play().catch(()=>{})};document.addEventListener("visibilitychange",p);addEventListener("pageshow",p);p()})();</script><script>
+(function(){var me=document.querySelector('#hr-comp-feeds .cf-me');if(!me)return;
+var cv=document.createElement('canvas');cv.className='fx-canvas';document.body.appendChild(cv);var ctx=cv.getContext('2d');
+var P=[],on=false,timer=null,raf=null,D=window.devicePixelRatio||1;
+function size(){cv.width=innerWidth*D;cv.height=innerHeight*D;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px';ctx.setTransform(D,0,0,D,0,0)}size();addEventListener('resize',size);
+var cols=['#B8913F','#D9A93B','#E46B8F','#1D6F93','#F2B33D','#8E5BD6'];
+function star(x,y,r){ctx.beginPath();for(var i=0;i<8;i++){var a=i*Math.PI/4,rr=i%2?r*.38:r;ctx.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}ctx.closePath();ctx.fill()}
+function burst(){var r=me.getBoundingClientRect(),x=r.left+r.width*(.15+Math.random()*.7),y=r.top+r.height*(.05+Math.random()*.45),c=cols[Math.random()*cols.length|0];
+for(var i=0;i<60;i++){var a=Math.random()*6.283,sp=1.4+Math.random()*3.6;P.push({x:x,y:y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,l:1,c:c,r:2.2+Math.random()*2.4,s:Math.random()<.3})}}
+function sparkle(){var r=me.getBoundingClientRect();for(var i=0;i<5;i++)P.push({x:r.left+Math.random()*r.width,y:r.top+Math.random()*r.height,vx:0,vy:-.25,l:1,c:'#D9A93B',r:3.5+Math.random()*4.5,s:true,tw:true})}
+function step(){ctx.clearRect(0,0,innerWidth,innerHeight);P=P.filter(function(p){return p.l>0});
+P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;if(!p.tw){p.vy+=.05;p.vx*=.985}p.l-=p.tw?.022:.013;ctx.globalAlpha=Math.max(0,p.l);ctx.fillStyle=p.c;
+if(p.s)star(p.x,p.y,p.tw?p.r*(1+Math.sin(p.l*14)*.45):p.r*1.7);else{ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fill()}});
+ctx.globalAlpha=1;raf=(on||P.length)?requestAnimationFrame(step):null}
+me.addEventListener('mouseenter',function(){on=true;burst();sparkle();clearInterval(timer);timer=setInterval(function(){burst();sparkle();sparkle()},420);if(!raf)step()});
+me.addEventListener('mouseleave',function(){on=false;clearInterval(timer)});})();
+</script>
+</body>
 </html>
